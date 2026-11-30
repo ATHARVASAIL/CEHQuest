@@ -29,3 +29,16 @@ The APK appears in `app/build/outputs/apk/debug/`.
   to the web version, and Import progress code to bring it back.
 - Cloud sync and the "Explain it differently" button need the claude.ai version of the app;
   they are hidden in the offline APK.
+
+## Maya's voice (talk and listen)
+- Maya reads lessons, questions and flashcards aloud with Android's built-in text-to-speech (Google Speech Services). No internet needed once a voice is installed.
+- Tap the 🎙 mic in Maya's chat and speak: Google's speech screen opens, then Maya answers out loud.
+- 🎧 Hands-free in a lesson: Maya reads every card and moves on by herself; she stops at checkpoints so you can answer (tap or say the letter in her chat). The screen stays on while she reads.
+- If Maya is silent: Settings → System → Languages → Text-to-speech output → choose "Speech Services by Google" and install the English voice.
+- In the APK Maya answers from your guide (offline brain). The AI version of Maya (free-form answers) works when you open the app link in Chrome.
+
+## Direct APK download (no zip)
+Every build also publishes the APK under **Releases** on your repo page.
+Direct link (replace USERNAME and REPO with yours):
+https://github.com/USERNAME/REPO/releases/latest/download/CEHQuest.apk
+Open it on your phone, tap Download, then open CEHQuest.apk and tap Install.
